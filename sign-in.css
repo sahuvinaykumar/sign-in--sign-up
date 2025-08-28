@@ -1,0 +1,83 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div1 {
+    height: 400px;
+    width: 390px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+    gap: 16px;
+    background-color: white;
+}
+
+.heading-para {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+p {
+    font-size: 14px;
+
+}
+
+a {
+    text-decoration: none;
+    width: 100%;
+}
+
+.email {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.email input {
+    padding: 10px;
+    border: 1px solid rgba(128, 128, 128, 0.425);
+    border-radius: 10px;
+}
+
+button {
+    height: 35px;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+    background-color: #2563eb;
+    color: #f3f4f6;
+    font-weight: 600;
+}
+
+.hr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: gray;
+    width: 100%;
+}
+
+.line {
+    height: 1px;
+    width: 45%;
+    background-color: gray;
+}

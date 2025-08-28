@@ -1,0 +1,168 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    background-color: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.div1 {
+    height: 500px;
+    width: 450px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+    gap: 20px;
+    background-color: white;
+}
+
+.heading-para {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+p {
+    font-size: 14px;
+    color: gray;
+}
+
+a {
+    text-decoration: none;
+    color: #2563eb;
+
+}
+
+.heading-para img {
+    height: 50px;
+    width: 50px;
+}
+
+.setup {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 0px 40px;
+    position: relative;
+}
+
+.no {
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: #e5e7eb;
+    color: rgba(0, 0, 0, 0.61);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 600;
+}
+
+.role {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    color: gray;
+}
+
+.hr {
+    width: 80%;
+    height: 1px;
+    display: flex;
+    gap: 28px;
+    position: absolute;
+    top: 5%;
+    padding: 0px 40px;
+}
+
+.line {
+    height: 2px;
+    width: 30%;
+    background-color: rgba(128, 128, 128, 0.388);
+    margin-top: 18px;
+    margin-left: 16px;
+}
+
+.d-list {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 5px;
+    margin-top: 8px;
+}
+
+#role {
+    padding: 7px 15px;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid rgba(128, 128, 128, 0.388);
+
+}
+
+.nxt-btn {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    border-bottom: 1px solid rgba(128, 128, 128, 0.388);
+}
+
+.nxt-btn button {
+    padding: 10px 13px;
+    background-color: #2563eb;
+    border-radius: 7px;
+    border: transparent;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+form {
+    height: 40%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.country-state {
+    display: flex;
+    gap: 15px;
+}
+
+label {
+    font-size: 14px;
+}
+
+.div-input {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.div-input input {
+    padding: 8px;
+    border: 1px solid rgba(128, 128, 128, 0.459);
+    border-radius: 5px;
+}
+
+.password {
+    width: 100%;
+    border: 1px solid rgba(128, 128, 128, 0.459);
+    border-radius: 5px;
+}
