@@ -1,31 +1,43 @@
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.css"
+        integrity="sha512-kJlvECunwXftkPwyvHbclArO8wszgBGisiLeuDFwNM8ws+wKIw0sv1os3ClWZOcrEB2eRXULYUsm8OVRGJKwGA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
     <link rel="stylesheet" href="./sign-in.css">
-    
+
 </head>
+
 <body>
     <div class="container">
         <div class="div1">
-            
+
             <div class="heading-para">
                 <h2>Sign In</h2>
                 <p>Welcome back! Please sign in.</p>
             </div>
-            
+
             <div class="email">
                 <label for="email">Email</label>
                 <input type="email" name="email" id="email" required placeholder="you@example.com">
             </div>
 
             <div class="email">
-                <label for="pass">Password</label>
-                <input type="password" name="password" id="pass" required placeholder="Enter your password">
+                <label for="pass">Enter Your Password *</label>
+                <div class="password">
+                    <input type="password" style="width: 90%; border: none; outline: none;" name="password" id="pass"
+                        placeholder="Password" required>
+                    <i class="ri-eye-fill"></i>
+                </div>
             </div>
 
-            <a href="#" style="width: 100%;"><p style="font-size: 12px; text-align: right;">Forgot Password?</p></a>
+            <a href="#" style="width: 100%;">
+                <p style="font-size: 12px; text-align: right;">Forgot Password?</p>
+            </a>
 
             <a href="#">
                 <button>Sign In</button>
@@ -43,4 +55,5 @@
         </div>
     </div>
 </body>
+
 </html>

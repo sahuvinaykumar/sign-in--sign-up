@@ -82,3 +82,9 @@ button {
     width: 45%;
     background-color: gray;
 }
+
+.password {
+    width: 100%;
+    border: 1px solid rgba(128, 128, 128, 0.425);
+    border-radius: 10px;
+}
